@@ -1,0 +1,2 @@
+# Smart.game
+Amazing.smart
